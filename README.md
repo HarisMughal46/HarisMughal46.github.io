@@ -34,7 +34,7 @@ HarisMughal46.github.io/
 ## Content
 All content is real and lives in `index.html`: LinkedIn (`linkedin.com/in/harismughal-hm4646`), GitHub, email (`CONTACT_EMAIL` in the script too), About, quick facts, skills, certifications, **nine** project cards, and the experience/education timeline.
 
-Featured projects: **Projexa**, **Nebula AI Ops**, and **Traino – Training Aide**. Projexa is a private repository, so its card shows a "Private repo" label with no GitHub link. Traino (the final-year project) links to its public repo, [HarisMughal46/Traino_Training_Aide](https://github.com/HarisMughal46/Traino_Training_Aide). Older links to `#project/traino-trainee-aide` still open the Traino card.
+Featured projects: **Projexa**, **Nebula AI Ops**, and **Traino – Training Aide**. Projexa is a private repository, so its card shows a "Private repo" label with no GitHub link. Traino (the final-year project) links to its public repo, [HarisMughal46/Traino_Training_Aide](https://github.com/HarisMughal46/Traino_Training_Aide), and uses real app screenshots of the home page, course catalog and trainers directory. Older links to `#project/traino-trainee-aide` still open the Traino card.
 
 **Colors and fonts:** edit the CSS variables at the top of `<style>` (`--accent`, `--accent-2`, neutrals, `--font-head`, `--font-body`). The dark theme overrides appear twice (the `prefers-color-scheme` block and `[data-theme="dark"]`), so keep both in sync. Re-check contrast after you change colors.
 
