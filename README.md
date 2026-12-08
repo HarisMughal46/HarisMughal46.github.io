@@ -1,4 +1,4 @@
-# Haris Mughal — Portfolio
+# Haris Abdul Jabbar — Portfolio
 
 A fast, accessible, single-file personal portfolio. Almost everything (HTML, CSS, JS and icons) lives in **`index.html`**. The only regular external requests are Google Fonts (Space Grotesk, Inter and JetBrains Mono, with system-font fallbacks) and small skill-icon SVGs from jsDelivr.
 
@@ -16,7 +16,7 @@ HarisMughal46.github.io/
 │   ├── haris.webp / .jpg   # portrait (plus 400px srcset variants)
 │   ├── Haris_Mughal_CV.pdf
 │   ├── project-ui/         # project thumbnails
-│   └── gallery/            # Job Portal, Traino and StandalonePOS screenshots
+│   └── gallery/            # extra modal screenshots (Job Portal, Traino, StandalonePOS, Nebula)
 └── README.md
 ```
 
@@ -39,6 +39,8 @@ Current role: full-time **.NET Developer at Synavos Global** (since November 202
 Featured projects: **StandalonePOS**, **Projexa**, **Nebula AI Ops**, and **Traino – Training Aide**. StandalonePOS and Projexa are private repositories, so their cards show a "Private repo" label with no GitHub link. StandalonePOS uses real screenshots of a demo shop (sample data). Traino (the final-year project) links to its public repo, [HarisMughal46/Traino_Training_Aide](https://github.com/HarisMughal46/Traino_Training_Aide), and uses real app screenshots of the home page, course catalog and trainers directory. Older links to `#project/traino-trainee-aide` still open the Traino card.
 
 **Colors and fonts:** edit the CSS variables at the top of `<style>` (`--accent`, `--accent-2`, neutrals, `--font-head`, `--font-body`). The dark theme overrides appear twice (the `prefers-color-scheme` block and `[data-theme="dark"]`), so keep both in sync. Re-check contrast after you change colors.
+
+**Swapping a project image:** replace the file the card points to (for example `assets/project-ui/lumen-chatbot.webp`, 1200×675, webp) and keep the same file name, or edit the `<img src>` and `alt` in the card. Extra modal images go in `assets/gallery/` and are listed in the card's `data-gallery` attribute (`path|caption`, comma separated, no commas inside captions). The code snippet shown in each project's details lives in the card's `<template class="project-snippet">`.
 
 **Adding a project:** copy one `<article class="project-card">` block. Featured cards also use the `featured` class and a "Featured" badge.
 
