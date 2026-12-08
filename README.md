@@ -16,7 +16,7 @@ HarisMughal46.github.io/
 │   ├── haris.webp / .jpg   # portrait (plus 400px srcset variants)
 │   ├── Haris_Mughal_CV.pdf
 │   ├── project-ui/         # project thumbnails
-│   └── gallery/            # extra modal screenshots (Job Portal, Traino, StandalonePOS, Nebula)
+│   └── gallery/            # extra modal screenshots (Job Portal, Traino, Offshelf, Nebula)
 └── README.md
 ```
 
@@ -36,7 +36,7 @@ All content is real and lives in `index.html`: LinkedIn (`linkedin.com/in/harism
 
 Current role: full-time **.NET Developer at Synavos Global** (since November 2026, after interning there). The About section and the experience timeline reflect this.
 
-Featured projects: **StandalonePOS**, **Projexa**, **Nebula AI Ops**, and **Traino – Training Aide**. StandalonePOS and Projexa are private repositories, so their cards show a "Private repo" label with no GitHub link. StandalonePOS uses real screenshots of a demo shop (sample data). Traino (the final-year project) links to its public repo, [HarisMughal46/Traino_Training_Aide](https://github.com/HarisMughal46/Traino_Training_Aide), and uses real app screenshots of the home page, course catalog and trainers directory. Older links to `#project/traino-trainee-aide` still open the Traino card.
+Featured projects: **Offshelf**, **Projexa**, **Nebula AI Ops**, and **Traino – Training Aide**. Offshelf and Projexa are private repositories, so their cards show a "Private repo" label with no GitHub link. Offshelf uses real screenshots of a demo shop (sample data). Traino (the final-year project) links to its public repo, [HarisMughal46/Traino_Training_Aide](https://github.com/HarisMughal46/Traino_Training_Aide), and uses real app screenshots of the home page, course catalog and trainers directory. Older links to `#project/traino-trainee-aide` still open the Traino card.
 
 **Colors and fonts:** edit the CSS variables at the top of `<style>` (`--accent`, `--accent-2`, neutrals, `--font-head`, `--font-body`). The dark theme overrides appear twice (the `prefers-color-scheme` block and `[data-theme="dark"]`), so keep both in sync. Re-check contrast after you change colors.
 
