@@ -16,12 +16,12 @@ HarisMughal46.github.io/
 │   ├── haris.webp / .jpg   # portrait (plus 400px srcset variants)
 │   ├── Haris_Mughal_CV.pdf
 │   ├── project-ui/         # project thumbnails
-│   └── gallery/            # Job Portal screenshots
+│   └── gallery/            # Job Portal, Traino and StandalonePOS screenshots
 └── README.md
 ```
 
 ## Features
-- Mobile-first, responsive (checked at 360 / 768 / 1280 px)
+- Mobile-first, responsive (checked at 390 / 768 / 1024 / 1440 / 1920 px); the project grid is 4 cards per row from 1280px, then 3, 2 and 1
 - Light and dark themes follow `prefers-color-scheme` by default; the toggle's choice is saved in `localStorage` (`theme` key)
 - Sticky navbar with mobile menu (Esc / outside-click closes it), smooth scrolling, active-section highlighting
 - Command palette (Ctrl+K / ⌘K) and a project details modal (Esc, overlay click, and the close button all dismiss it)
@@ -32,9 +32,11 @@ HarisMughal46.github.io/
 - Contact form with client-side validation that opens a pre-filled `mailto:` link (no backend)
 
 ## Content
-All content is real and lives in `index.html`: LinkedIn (`linkedin.com/in/harismughal-hm4646`), GitHub, email (`CONTACT_EMAIL` in the script too), About, quick facts, skills, certifications, **nine** project cards, and the experience/education timeline.
+All content is real and lives in `index.html`: LinkedIn (`linkedin.com/in/harismughal-hm4646`), GitHub, email (`CONTACT_EMAIL` in the script too), About, quick facts, skills, certifications, **ten** project cards, and the experience/education timeline.
 
-Featured projects: **Projexa**, **Nebula AI Ops**, and **Traino – Training Aide**. Projexa is a private repository, so its card shows a "Private repo" label with no GitHub link. Traino (the final-year project) links to its public repo, [HarisMughal46/Traino_Training_Aide](https://github.com/HarisMughal46/Traino_Training_Aide), and uses real app screenshots of the home page, course catalog and trainers directory. Older links to `#project/traino-trainee-aide` still open the Traino card.
+Current role: full-time **.NET Developer at Synavos Global** (since November 2026, after interning there). The About section and the experience timeline reflect this.
+
+Featured projects: **StandalonePOS**, **Projexa**, **Nebula AI Ops**, and **Traino – Training Aide**. StandalonePOS and Projexa are private repositories, so their cards show a "Private repo" label with no GitHub link. StandalonePOS uses real screenshots of a demo shop (sample data). Traino (the final-year project) links to its public repo, [HarisMughal46/Traino_Training_Aide](https://github.com/HarisMughal46/Traino_Training_Aide), and uses real app screenshots of the home page, course catalog and trainers directory. Older links to `#project/traino-trainee-aide` still open the Traino card.
 
 **Colors and fonts:** edit the CSS variables at the top of `<style>` (`--accent`, `--accent-2`, neutrals, `--font-head`, `--font-body`). The dark theme overrides appear twice (the `prefers-color-scheme` block and `[data-theme="dark"]`), so keep both in sync. Re-check contrast after you change colors.
 
